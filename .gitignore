@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+*.spec
+assets/shield.ico
+assets/vpn.ico
+windows/assets/vpn.ico
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

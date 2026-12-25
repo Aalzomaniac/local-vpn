@@ -1,0 +1,69 @@
+# Curated baseline privacy & ad-tracker blocklist (shared by Windows and Android)
+# Format: one domain per line (matches exact domain and all subdomains).
+
+# Advertising networks
+doubleclick.net
+googlesyndication.com
+googleadservices.com
+adservice.google.com
+pagead2.googlesyndication.com
+ads.yahoo.com
+ads.pubmatic.com
+adnxs.com
+advertising.com
+taboola.com
+outbrain.com
+criteo.com
+rubiconproject.com
+openx.net
+casalemedia.com
+popads.net
+propellerads.com
+revcontent.com
+mgid.com
+media.net
+
+# Tracking & Analytics
+google-analytics.com
+analytics.google.com
+googletagmanager.com
+scorecardresearch.com
+quantserve.com
+mixpanel.com
+segment.io
+amplitude.com
+hotjar.com
+fullstory.com
+clarity.ms
+mouseflow.com
+crazyegg.com
+omtrdc.net
+demdex.net
+krxd.net
+bluekai.com
+exelator.com
+branch.io
+appsflyer.com
+adjust.com
+kochava.com
+
+# Telemetry & Fingerprinting
+telemetry.microsoft.com
+vortex.data.microsoft.com
+settings-win.data.microsoft.com
+watson.telemetry.microsoft.com
+metrics.icloud.com
+app-measurement.com
+graph.instagram.com
+pixel.facebook.com
+an.facebook.com
+tr.snapchat.com
+analytics.tiktok.com
+log-va.tiktokv.com
+ads.tiktok.com
+events.data.microsoft.com
+browser.events.data.msn.com
+
+# Known test / example blocked domains
+blocked.localvpn.test
+tracker.example.invalid
